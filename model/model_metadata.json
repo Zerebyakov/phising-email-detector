@@ -1,0 +1,11 @@
+{
+  "model_name": "TF-IDF + Information Gain + Random Forest",
+  "threshold": 0.26124996417509333,
+  "selected_percentile": 50,
+  "positive_class": 1,
+  "negative_class": 0,
+  "python_version": "3.12.16",
+  "scikit_learn_version": "1.9.1",
+  "numpy_version": "2.5.4",
+  "joblib_version": "1.6.0"
+}

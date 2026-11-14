@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# model
+model/phishing_tfidf_information_gain_random_forest.joblib
