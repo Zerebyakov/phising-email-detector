@@ -1,7 +1,7 @@
 {
   "model_name": "TF-IDF + Information Gain + Random Forest",
-  "threshold": 0.26124996417509333,
-  "selected_percentile": 50,
+  "threshold": 0.4596771284291064,
+  "selected_percentile": 75,
   "positive_class": 1,
   "negative_class": 0,
   "python_version": "3.12.16",

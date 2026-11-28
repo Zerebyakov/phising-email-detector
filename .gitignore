@@ -221,3 +221,4 @@ __marimo__/
 
 # model
 model/phishing_tfidf_information_gain_random_forest.joblib
+model/rf_tfidf_binary_mi_seven_datasets.joblib

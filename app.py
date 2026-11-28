@@ -172,20 +172,21 @@ if submitted:
 
             score = result["phishing_score"]
             threshold = result["threshold"]
-
+            
             if result["prediction"] == 1:
 
-                st.error("Indikasi phishing terdeteksi")
+                st.error("Indikasi phishing/spam terdeteksi")
 
                 st.markdown(
                     """
                     <div class="result-card">
                         <div class="result-title" style="color:#F87171;">
-                            PHISHING DETECTED
+                            POSITIVE CLASS DETECTED
                         </div>
                         <div class="result-description">
                             Email ini memiliki karakteristik yang
-                            mengindikasikan adanya aktivitas phishing.
+                            sesuai dengan kelas positif pada dataset
+                            eksperimen (phishing/spam).
                             Periksa pengirim, tautan, dan permintaan
                             informasi sensitif sebelum mengambil tindakan.
                         </div>
@@ -196,19 +197,18 @@ if submitted:
 
             else:
 
-                st.success("Tidak terindikasi phishing")
+                st.success("Diprediksi sebagai benign/legitimate")
 
                 st.markdown(
                     """
                     <div class="result-card">
                         <div class="result-title" style="color:#4ADE80;">
-                            NON-PHISHING
+                            BENIGN / LEGITIMATE
                         </div>
                         <div class="result-description">
-                            Email ini tidak melewati threshold klasifikasi
-                            phishing yang digunakan oleh model.
-                            Tetap periksa email jika terdapat indikasi
-                            mencurigakan.
+                            Email ini tidak melewati threshold kelas
+                            positif model. Hasil ini bukan jaminan
+                            bahwa email sepenuhnya aman.
                         </div>
                     </div>
                     """,
@@ -224,7 +224,7 @@ if submitted:
 
             with col1:
                 st.metric(
-                    label="Phishing Probability",
+                    label="Positive-Class Score (Phishing/Spam)",
                     value=f"{score * 100:.2f}%"
                 )
 
